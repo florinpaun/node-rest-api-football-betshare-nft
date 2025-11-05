@@ -43,3 +43,7 @@ Run generateHash.js
     ├──> Enter secret salt (password)
     │
     └──> 📊 HASH GENERATED: 0xabc123...
+
+<img width="1073" height="764" alt="2025-11-05_14-56" src="https://github.com/user-attachments/assets/0d7cae8f-6e74-4d55-a3ab-2d0f3a3c360f" />
+
+
